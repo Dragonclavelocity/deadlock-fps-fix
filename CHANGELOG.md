@@ -5,6 +5,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-11-29
+
+### Fixed
+- FOV writes to `gameinfo.gi` are re-checked against the current Deadlock build, so a game update no longer leaves a stale `r_aspectratio` value
+- Shader cache clear now also removes the DirectX cache from `LOCALAPPDATA` when Steam moved it after a big update
+- Restore from a backup no longer drops the launch options
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
@@ -16,5 +23,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Backups before every change, history with a "now vs backup" table, one-click restore, and an "Original settings" backup kept forever.
 - Settings: game and file detection, behaviour toggles, English and Spanish interface, update check from GitHub Releases, copy diagnostics.
 
-[Unreleased]: https://github.com/Dragonclavelocity/deadlock-fps-fix/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Dragonclavelocity/deadlock-fps-fix/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/Dragonclavelocity/deadlock-fps-fix/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Dragonclavelocity/deadlock-fps-fix/releases/tag/v1.0.0
