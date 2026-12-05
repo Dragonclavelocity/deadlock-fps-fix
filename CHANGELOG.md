@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.2 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- FOV writes re-check the current Deadlock build after a game update
+- Restore from backup no longer drops launch options
+
 ## [1.0.1] - 2026-11-29
 
 ### Fixed
