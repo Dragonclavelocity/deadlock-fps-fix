@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.3 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Shader cache clear covers the winter update layout
+- Backup restore keeps custom launch options intact
+
 ## 1.0.2 — 05 December 2026
 
 A maintenance release.

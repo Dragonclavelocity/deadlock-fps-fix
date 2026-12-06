@@ -147,8 +147,8 @@ Nothing is injected, and there is no overlay, no driver and no background servic
 
 | Package | File | Notes |
 |---|---|---|
-| Installer | [`DeadlockFPSFix-Setup-1.0.2-x64.exe`](https://github.com/Dragonclavelocity/deadlock-fps-fix/releases/latest/download/deadlock-fps-fix.zip) | Start menu entry, auto-updates from GitHub Releases |
-| Portable | [`DeadlockFPSFix-Setup-1.0.2-x64.exe`](https://github.com/Dragonclavelocity/deadlock-fps-fix/releases/latest/download/deadlock-fps-fix.zip) | Unzip and run, settings stay in the folder |
+| Installer | [`DeadlockFPSFix-Setup-1.0.3-x64.exe`](https://github.com/Dragonclavelocity/deadlock-fps-fix/releases/latest/download/deadlock-fps-fix.zip) | Start menu entry, auto-updates from GitHub Releases |
+| Portable | [`DeadlockFPSFix-Setup-1.0.3-x64.exe`](https://github.com/Dragonclavelocity/deadlock-fps-fix/releases/latest/download/deadlock-fps-fix.zip) | Unzip and run, settings stay in the folder |
 | winget | `winget install DeadlockFPSFix.DeadlockFPSFix` | After the package is accepted |
 | Scoop | `scoop install extras/deadlock-fps-fix` | After the package is accepted |
 
