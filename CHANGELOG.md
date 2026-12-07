@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.4 — 07 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- FOV writes cover the winter balance patch build
+- Backup restore keeps DPI settings intact
+
 ## 1.0.3 — 06 December 2026
 
 A maintenance release.

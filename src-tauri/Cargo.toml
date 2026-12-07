@@ -1,6 +1,6 @@
 [package]
 name = "deadlock-fps-fix"
-version = "1.0.3"
+version = "1.0.4"
 description = "Deadlock FPS boost and settings tool"
 authors = ["Dragonclavelocity"]
 license = "MIT"
