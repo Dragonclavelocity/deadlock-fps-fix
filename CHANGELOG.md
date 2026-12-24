@@ -3,6 +3,15 @@
 All notable changes to Deadlock FPS Fix are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## 1.0.10 — 24 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- FOV writes re-check the current build
+- Backup restore keeps DPI settings
+
 ## 1.0.9 — 22 December 2026
 
 A maintenance release.
